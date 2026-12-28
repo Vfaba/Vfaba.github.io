@@ -9,3 +9,11 @@ body {
   text-align: center;
   margin: 0;
 }
+
+#cs {
+  color: #FFFFFF;
+  font-size: 5vw;
+  font-family: Anton,Impact,sans-serif;
+  text-align: center;
+  margin: 0;  
+}
